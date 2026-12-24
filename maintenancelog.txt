@@ -1,4 +1,0 @@
-log_id,equipment_id,maintenance_type,fault_code,diagnosis,action_taken,provenance
-ML-0001,MTR-SIE-001,Corrective,BRG-TEMP,Lubrication degradation,Relubricated and inspected bearing,SIMULATED
-ML-0002,MTR-ABB-001,Inspection,VIB-HIGH,Misalignment or imbalance,Performed alignment and vibration checks,SIMULATED
-ML-0003,MTR-WEG-001,Preventive,MTR-OVH,Cooling restriction or overload,Scheduled inspection and preventive servicing,SIMULATED
