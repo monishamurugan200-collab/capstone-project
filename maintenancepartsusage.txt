@@ -1,3 +1,0 @@
-usage_id,log_id,equipment_id,spare_id,part_description,quantity,provenance
-PU-0001,ML-0001,MTR-SIE-001,SP-BRG-001,Drive-end rolling bearing,1,SIMULATED
-PU-0002,ML-0003,MTR-WEG-001,SP-FAN-002,Cooling fan,1,SIMULATED
