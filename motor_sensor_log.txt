@@ -1,4 +1,0 @@
-reading_id,log_id,equipment_id,vibration_mm_s,temperature_c,current_a,speed_rpm,load_percent
-SR-0001-01,ML-0001,MTR-SIE-001,7.12,91.2,28.4,1472,85
-SR-0001-02,ML-0001,MTR-SIE-001,7.45,92.1,28.8,1471,86
-SR-0001-03,ML-0001,MTR-SIE-001,6.98,90.4,28.1,1470,84
