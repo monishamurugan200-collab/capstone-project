@@ -1,0 +1,151 @@
+log_id,equipment_id,maintenance_type,fault_code,diagnosis,action_taken,provenance
+ML-0001,MTR-SIE-001,Corrective,BRG-TEMP,Lubrication degradation,Relubricated and inspected bearing,SIMULATED
+ML-0002,MTR-ABB-001,Inspection,VIB-HIGH,Misalignment or imbalance,Performed alignment and vibration checks,SIMULATED
+ML-0003,MTR-WEG-001,Preventive,MTR-OVH,Cooling restriction or overload,Scheduled inspection and preventive servicing,SIMULATED
+ML-0004,MTR-WEG-001,Corrective,BRG-TEMP,Lubrication degradation,Relubricated and inspected bearing,SIMULATED
+ML-0005,MTR-ABB-001,Corrective,BRG-TEMP,Lubrication degradation,Relubricated and inspected bearing,SIMULATED
+ML-0006,MTR-ABB-001,Corrective,BRG-TEMP,Lubrication degradation,Relubricated and inspected bearing,SIMULATED
+ML-0007,MTR-ABB-001,Inspection,VIB-HIGH,Misalignment or imbalance,Performed alignment and vibration checks,SIMULATED
+ML-0008,MTR-ABB-001,Preventive,MTR-OVH,Cooling restriction or overload,Scheduled inspection and preventive servicing,SIMULATED
+ML-0009,MTR-SIE-001,Corrective,BRG-TEMP,Lubrication degradation,Relubricated and inspected bearing,SIMULATED
+ML-0010,MTR-SIE-001,Inspection,VIB-HIGH,Misalignment or imbalance,Performed alignment and vibration checks,SIMULATED
+ML-0011,MTR-ABB-001,Inspection,VIB-HIGH,Misalignment or imbalance,Performed alignment and vibration checks,SIMULATED
+ML-0012,MTR-SIE-001,Preventive,MTR-OVH,Cooling restriction or overload,Scheduled inspection and preventive servicing,SIMULATED
+ML-0013,MTR-ABB-001,Preventive,MTR-OVH,Cooling restriction or overload,Scheduled inspection and preventive servicing,SIMULATED
+ML-0014,MTR-WEG-001,Inspection,VIB-HIGH,Misalignment or imbalance,Performed alignment and vibration checks,SIMULATED
+ML-0015,MTR-WEG-001,Corrective,BRG-TEMP,Lubrication degradation,Relubricated and inspected bearing,SIMULATED
+ML-0016,MTR-ABB-001,Corrective,BRG-TEMP,Lubrication degradation,Relubricated and inspected bearing,SIMULATED
+ML-0017,MTR-SIE-001,Corrective,BRG-TEMP,Lubrication degradation,Relubricated and inspected bearing,SIMULATED
+ML-0018,MTR-WEG-001,Corrective,BRG-TEMP,Lubrication degradation,Relubricated and inspected bearing,SIMULATED
+ML-0019,MTR-SIE-001,Preventive,MTR-OVH,Cooling restriction or overload,Scheduled inspection and preventive servicing,SIMULATED
+ML-0020,MTR-WEG-001,Inspection,VIB-HIGH,Misalignment or imbalance,Performed alignment and vibration checks,SIMULATED
+ML-0021,MTR-ABB-001,Corrective,BRG-TEMP,Lubrication degradation,Relubricated and inspected bearing,SIMULATED
+ML-0022,MTR-SIE-001,Preventive,MTR-OVH,Cooling restriction or overload,Scheduled inspection and preventive servicing,SIMULATED
+ML-0023,MTR-SIE-001,Preventive,MTR-OVH,Cooling restriction or overload,Scheduled inspection and preventive servicing,SIMULATED
+ML-0024,MTR-ABB-001,Inspection,VIB-HIGH,Misalignment or imbalance,Performed alignment and vibration checks,SIMULATED
+ML-0025,MTR-SIE-001,Preventive,MTR-OVH,Cooling restriction or overload,Scheduled inspection and preventive servicing,SIMULATED
+ML-0026,MTR-SIE-001,Inspection,VIB-HIGH,Misalignment or imbalance,Performed alignment and vibration checks,SIMULATED
+ML-0027,MTR-SIE-001,Preventive,MTR-OVH,Cooling restriction or overload,Scheduled inspection and preventive servicing,SIMULATED
+ML-0028,MTR-ABB-001,Inspection,VIB-HIGH,Misalignment or imbalance,Performed alignment and vibration checks,SIMULATED
+ML-0029,MTR-ABB-001,Corrective,BRG-TEMP,Lubrication degradation,Relubricated and inspected bearing,SIMULATED
+ML-0030,MTR-WEG-001,Preventive,MTR-OVH,Cooling restriction or overload,Scheduled inspection and preventive servicing,SIMULATED
+ML-0031,MTR-SIE-001,Corrective,BRG-TEMP,Lubrication degradation,Relubricated and inspected bearing,SIMULATED
+ML-0032,MTR-WEG-001,Preventive,MTR-OVH,Cooling restriction or overload,Scheduled inspection and preventive servicing,SIMULATED
+ML-0033,MTR-SIE-001,Inspection,VIB-HIGH,Misalignment or imbalance,Performed alignment and vibration checks,SIMULATED
+ML-0034,MTR-ABB-001,Preventive,MTR-OVH,Cooling restriction or overload,Scheduled inspection and preventive servicing,SIMULATED
+ML-0035,MTR-WEG-001,Preventive,MTR-OVH,Cooling restriction or overload,Scheduled inspection and preventive servicing,SIMULATED
+ML-0036,MTR-ABB-001,Preventive,MTR-OVH,Cooling restriction or overload,Scheduled inspection and preventive servicing,SIMULATED
+ML-0037,MTR-WEG-001,Preventive,MTR-OVH,Cooling restriction or overload,Scheduled inspection and preventive servicing,SIMULATED
+ML-0038,MTR-ABB-001,Corrective,BRG-TEMP,Lubrication degradation,Relubricated and inspected bearing,SIMULATED
+ML-0039,MTR-WEG-001,Inspection,VIB-HIGH,Misalignment or imbalance,Performed alignment and vibration checks,SIMULATED
+ML-0040,MTR-WEG-001,Inspection,VIB-HIGH,Misalignment or imbalance,Performed alignment and vibration checks,SIMULATED
+ML-0041,MTR-WEG-001,Inspection,VIB-HIGH,Misalignment or imbalance,Performed alignment and vibration checks,SIMULATED
+ML-0042,MTR-ABB-001,Corrective,BRG-TEMP,Lubrication degradation,Relubricated and inspected bearing,SIMULATED
+ML-0043,MTR-WEG-001,Corrective,BRG-TEMP,Lubrication degradation,Relubricated and inspected bearing,SIMULATED
+ML-0044,MTR-ABB-001,Inspection,VIB-HIGH,Misalignment or imbalance,Performed alignment and vibration checks,SIMULATED
+ML-0045,MTR-SIE-001,Preventive,MTR-OVH,Cooling restriction or overload,Scheduled inspection and preventive servicing,SIMULATED
+ML-0046,MTR-WEG-001,Inspection,VIB-HIGH,Misalignment or imbalance,Performed alignment and vibration checks,SIMULATED
+ML-0047,MTR-WEG-001,Preventive,MTR-OVH,Cooling restriction or overload,Scheduled inspection and preventive servicing,SIMULATED
+ML-0048,MTR-ABB-001,Preventive,MTR-OVH,Cooling restriction or overload,Scheduled inspection and preventive servicing,SIMULATED
+ML-0049,MTR-ABB-001,Corrective,BRG-TEMP,Lubrication degradation,Relubricated and inspected bearing,SIMULATED
+ML-0050,MTR-WEG-001,Preventive,MTR-OVH,Cooling restriction or overload,Scheduled inspection and preventive servicing,SIMULATED
+ML-0051,MTR-SIE-001,Corrective,BRG-TEMP,Lubrication degradation,Relubricated and inspected bearing,SIMULATED
+ML-0052,MTR-ABB-001,Preventive,MTR-OVH,Cooling restriction or overload,Scheduled inspection and preventive servicing,SIMULATED
+ML-0053,MTR-ABB-001,Inspection,VIB-HIGH,Misalignment or imbalance,Performed alignment and vibration checks,SIMULATED
+ML-0054,MTR-SIE-001,Preventive,MTR-OVH,Cooling restriction or overload,Scheduled inspection and preventive servicing,SIMULATED
+ML-0055,MTR-SIE-001,Inspection,VIB-HIGH,Misalignment or imbalance,Performed alignment and vibration checks,SIMULATED
+ML-0056,MTR-WEG-001,Inspection,VIB-HIGH,Misalignment or imbalance,Performed alignment and vibration checks,SIMULATED
+ML-0057,MTR-WEG-001,Preventive,MTR-OVH,Cooling restriction or overload,Scheduled inspection and preventive servicing,SIMULATED
+ML-0058,MTR-ABB-001,Preventive,MTR-OVH,Cooling restriction or overload,Scheduled inspection and preventive servicing,SIMULATED
+ML-0059,MTR-SIE-001,Preventive,MTR-OVH,Cooling restriction or overload,Scheduled inspection and preventive servicing,SIMULATED
+ML-0060,MTR-WEG-001,Corrective,BRG-TEMP,Lubrication degradation,Relubricated and inspected bearing,SIMULATED
+ML-0061,MTR-SIE-001,Corrective,BRG-TEMP,Lubrication degradation,Relubricated and inspected bearing,SIMULATED
+ML-0062,MTR-WEG-001,Corrective,BRG-TEMP,Lubrication degradation,Relubricated and inspected bearing,SIMULATED
+ML-0063,MTR-SIE-001,Preventive,MTR-OVH,Cooling restriction or overload,Scheduled inspection and preventive servicing,SIMULATED
+ML-0064,MTR-WEG-001,Inspection,VIB-HIGH,Misalignment or imbalance,Performed alignment and vibration checks,SIMULATED
+ML-0065,MTR-WEG-001,Inspection,VIB-HIGH,Misalignment or imbalance,Performed alignment and vibration checks,SIMULATED
+ML-0066,MTR-ABB-001,Inspection,VIB-HIGH,Misalignment or imbalance,Performed alignment and vibration checks,SIMULATED
+ML-0067,MTR-WEG-001,Inspection,VIB-HIGH,Misalignment or imbalance,Performed alignment and vibration checks,SIMULATED
+ML-0068,MTR-WEG-001,Preventive,MTR-OVH,Cooling restriction or overload,Scheduled inspection and preventive servicing,SIMULATED
+ML-0069,MTR-SIE-001,Preventive,MTR-OVH,Cooling restriction or overload,Scheduled inspection and preventive servicing,SIMULATED
+ML-0070,MTR-WEG-001,Inspection,VIB-HIGH,Misalignment or imbalance,Performed alignment and vibration checks,SIMULATED
+ML-0071,MTR-SIE-001,Preventive,MTR-OVH,Cooling restriction or overload,Scheduled inspection and preventive servicing,SIMULATED
+ML-0072,MTR-WEG-001,Preventive,MTR-OVH,Cooling restriction or overload,Scheduled inspection and preventive servicing,SIMULATED
+ML-0073,MTR-ABB-001,Corrective,BRG-TEMP,Lubrication degradation,Relubricated and inspected bearing,SIMULATED
+ML-0074,MTR-ABB-001,Corrective,BRG-TEMP,Lubrication degradation,Relubricated and inspected bearing,SIMULATED
+ML-0075,MTR-WEG-001,Inspection,VIB-HIGH,Misalignment or imbalance,Performed alignment and vibration checks,SIMULATED
+ML-0076,MTR-SIE-001,Preventive,MTR-OVH,Cooling restriction or overload,Scheduled inspection and preventive servicing,SIMULATED
+ML-0077,MTR-ABB-001,Preventive,MTR-OVH,Cooling restriction or overload,Scheduled inspection and preventive servicing,SIMULATED
+ML-0078,MTR-ABB-001,Inspection,VIB-HIGH,Misalignment or imbalance,Performed alignment and vibration checks,SIMULATED
+ML-0079,MTR-ABB-001,Inspection,VIB-HIGH,Misalignment or imbalance,Performed alignment and vibration checks,SIMULATED
+ML-0080,MTR-WEG-001,Corrective,BRG-TEMP,Lubrication degradation,Relubricated and inspected bearing,SIMULATED
+ML-0081,MTR-WEG-001,Preventive,MTR-OVH,Cooling restriction or overload,Scheduled inspection and preventive servicing,SIMULATED
+ML-0082,MTR-ABB-001,Preventive,MTR-OVH,Cooling restriction or overload,Scheduled inspection and preventive servicing,SIMULATED
+ML-0083,MTR-WEG-001,Inspection,VIB-HIGH,Misalignment or imbalance,Performed alignment and vibration checks,SIMULATED
+ML-0084,MTR-SIE-001,Corrective,BRG-TEMP,Lubrication degradation,Relubricated and inspected bearing,SIMULATED
+ML-0085,MTR-SIE-001,Preventive,MTR-OVH,Cooling restriction or overload,Scheduled inspection and preventive servicing,SIMULATED
+ML-0086,MTR-WEG-001,Preventive,MTR-OVH,Cooling restriction or overload,Scheduled inspection and preventive servicing,SIMULATED
+ML-0087,MTR-SIE-001,Corrective,BRG-TEMP,Lubrication degradation,Relubricated and inspected bearing,SIMULATED
+ML-0088,MTR-ABB-001,Preventive,MTR-OVH,Cooling restriction or overload,Scheduled inspection and preventive servicing,SIMULATED
+ML-0089,MTR-WEG-001,Corrective,BRG-TEMP,Lubrication degradation,Relubricated and inspected bearing,SIMULATED
+ML-0090,MTR-SIE-001,Corrective,BRG-TEMP,Lubrication degradation,Relubricated and inspected bearing,SIMULATED
+ML-0091,MTR-ABB-001,Corrective,BRG-TEMP,Lubrication degradation,Relubricated and inspected bearing,SIMULATED
+ML-0092,MTR-ABB-001,Corrective,BRG-TEMP,Lubrication degradation,Relubricated and inspected bearing,SIMULATED
+ML-0093,MTR-ABB-001,Corrective,BRG-TEMP,Lubrication degradation,Relubricated and inspected bearing,SIMULATED
+ML-0094,MTR-WEG-001,Corrective,BRG-TEMP,Lubrication degradation,Relubricated and inspected bearing,SIMULATED
+ML-0095,MTR-ABB-001,Corrective,BRG-TEMP,Lubrication degradation,Relubricated and inspected bearing,SIMULATED
+ML-0096,MTR-SIE-001,Inspection,VIB-HIGH,Misalignment or imbalance,Performed alignment and vibration checks,SIMULATED
+ML-0097,MTR-SIE-001,Corrective,BRG-TEMP,Lubrication degradation,Relubricated and inspected bearing,SIMULATED
+ML-0098,MTR-WEG-001,Inspection,VIB-HIGH,Misalignment or imbalance,Performed alignment and vibration checks,SIMULATED
+ML-0099,MTR-WEG-001,Corrective,BRG-TEMP,Lubrication degradation,Relubricated and inspected bearing,SIMULATED
+ML-0100,MTR-WEG-001,Inspection,VIB-HIGH,Misalignment or imbalance,Performed alignment and vibration checks,SIMULATED
+ML-0101,MTR-SIE-001,Preventive,,Cooling restriction or overload,Scheduled inspection and preventive servicing,SIMULATED
+ML-0102,MTR-ABB-001,Inspection,VIB-HIGH,Misalignment or imbalance,Performed alignment and vibration checks,SIMULATED
+ML-0103,MTR-ABB-001,Preventive,MTR-OVH,Cooling restriction or overload,Scheduled inspection and preventive servicing,SIMULATED
+ML-0104,MTR-SIE-001,Preventive,MTR-OVH,Cooling restriction or overload,Scheduled inspection and preventive servicing,SIMULATED
+ML-0105,MTR-SIE-001,Corrective,BRG-TEMP,Lubrication degradation,Relubricated and inspected bearing,SIMULATED
+ML-0106,MTR-ABB-001,Preventive,MTR-OVH,Cooling restriction or overload,Scheduled inspection and preventive servicing,SIMULATED
+ML-0107,MTR-WEG-001,Preventive,MTR-OVH,Cooling restriction or overload,Scheduled inspection and preventive servicing,SIMULATED
+ML-0108,MTR-WEG-001,Preventive,MTR-OVH,Cooling restriction or overload,Scheduled inspection and preventive servicing,SIMULATED
+ML-0109,MTR-ABB-001,Corrective,BRG-TEMP,,Relubricated and inspected bearing,SIMULATED
+ML-0110,MTR-WEG-001,Inspection,VIB-HIGH,Misalignment or imbalance,Performed alignment and vibration checks,SIMULATED
+ML-0111,MTR-ABB-001,Inspection,VIB-HIGH,Misalignment or imbalance,Performed alignment and vibration checks,SIMULATED
+ML-0112,MTR-SIE-001,Preventive,MTR-OVH,Cooling restriction or overload,Scheduled inspection and preventive servicing,SIMULATED
+ML-0113,MTR-WEG-001,Inspection,VIB-HIGH,Misalignment or imbalance,Performed alignment and vibration checks,SIMULATED
+ML-0114,MTR-ABB-001,Preventive,MTR-OVH,Cooling restriction or overload,Scheduled inspection and preventive servicing,SIMULATED
+ML-0115,MTR-ABB-001,Inspection,VIB-HIGH,Misalignment or imbalance,Performed alignment and vibration checks,SIMULATED
+ML-0116,MTR-ABB-001,Corrective,BRG-TEMP,Lubrication degradation,Relubricated and inspected bearing,SIMULATED
+ML-0117,MTR-SIE-001,Inspection,VIB-HIGH,Misalignment or imbalance,Performed alignment and vibration checks,SIMULATED
+ML-0118,MTR-WEG-001,Corrective,BRG-TEMP,Lubrication degradation,Relubricated and inspected bearing,SIMULATED
+ML-0119,MTR-WEG-001,Preventive,MTR-OVH,Cooling restriction or overload,Scheduled inspection and preventive servicing,SIMULATED
+ML-0120,MTR-SIE-001,Inspection,VIB-HIGH,Misalignment or imbalance,Performed alignment and vibration checks,SIMULATED
+ML-0121,MTR-SIE-001,Preventive,MTR-OVH,Cooling restriction or overload,Scheduled inspection and preventive servicing,SIMULATED
+ML-0122,MTR-WEG-001,Inspection,VIB-HIGH,Misalignment or imbalance,Performed alignment and vibration checks,SIMULATED
+ML-0123,MTR-SIE-001,Preventive,MTR-OVH,Cooling restriction or overload,Scheduled inspection and preventive servicing,SIMULATED
+ML-0124,MTR-ABB-001,Preventive,MTR-OVH,Cooling restriction or overload,,SIMULATED
+ML-0125,MTR-WEG-001,Preventive,MTR-OVH,Cooling restriction or overload,Scheduled inspection and preventive servicing,SIMULATED
+ML-0126,MTR-WEG-001,Corrective,BRG-TEMP,Lubrication degradation,Relubricated and inspected bearing,SIMULATED
+ML-0127,MTR-ABB-001,Inspection,VIB-HIGH,Misalignment or imbalance,Performed alignment and vibration checks,SIMULATED
+ML-0128,MTR-ABB-001,Corrective,BRG-TEMP,Lubrication degradation,Relubricated and inspected bearing,SIMULATED
+ML-0129,MTR-ABB-001,Corrective,BRG-TEMP,Lubrication degradation,Relubricated and inspected bearing,SIMULATED
+ML-0130,MTR-WEG-001,Preventive,MTR-OVH,Cooling restriction or overload,Scheduled inspection and preventive servicing,SIMULATED
+ML-0131,MTR-WEG-001,Preventive,MTR-OVH,Cooling restriction or overload,Scheduled inspection and preventive servicing,SIMULATED
+ML-0132,MTR-ABB-001,,MTR-OVH,Cooling restriction or overload,Scheduled inspection and preventive servicing,SIMULATED
+ML-0133,MTR-ABB-001,Corrective,BRG-TEMP,Lubrication degradation,Relubricated and inspected bearing,SIMULATED
+ML-0134,MTR-WEG-001,Inspection,VIB-HIGH,Misalignment or imbalance,Performed alignment and vibration checks,SIMULATED
+ML-0135,MTR-SIE-001,Inspection,VIB-HIGH,,,SIMULATED
+ML-0136,MTR-WEG-001,Corrective,,Lubrication degradation,Relubricated and inspected bearing,SIMULATED
+ML-0137,MTR-ABB-001,Corrective,BRG-TEMP,,Relubricated and inspected bearing,SIMULATED
+ML-0138,MTR-WEG-001,Inspection,VIB-HIGH,Misalignment or imbalance,Performed alignment and vibration checks,SIMULATED
+ML-0139,MTR-SIE-001,Corrective,BRG-TEMP,Lubrication degradation,Relubricated and inspected bearing,SIMULATED
+ML-0140,MTR-ABB-001,Preventive,MTR-OVH,Cooling restriction or overload,Scheduled inspection and preventive servicing,SIMULATED
+ML-0141,MTR-WEG-001,Inspection,VIB-HIGH,Misalignment or imbalance,Performed alignment and vibration checks,SIMULATED
+ML-0142,MTR-SIE-001,Preventive,MTR-OVH,Cooling restriction or overload,Scheduled inspection and preventive servicing,SIMULATED
+ML-0143,MTR-ABB-001,Preventive,MTR-OVH,Cooling restriction or overload,,SIMULATED
+ML-0144,MTR-SIE-001,Corrective,BRG-TEMP,Lubrication degradation,Relubricated and inspected bearing,SIMULATED
+ML-0145,MTR-WEG-001,Preventive,MTR-OVH,Cooling restriction or overload,Scheduled inspection and preventive servicing,SIMULATED
+ML-0146,MTR-ABB-001,Preventive,MTR-OVH,Cooling restriction or overload,Scheduled inspection and preventive servicing,SIMULATED
+ML-0147,MTR-WEG-001,,VIB-HIGH,Misalignment or imbalance,Performed alignment and vibration checks,SIMULATED
+ML-0148,MTR-WEG-001,Corrective,BRG-TEMP,Lubrication degradation,Relubricated and inspected bearing,SIMULATED
+ML-0149,MTR-SIE-001,Preventive,MTR-OVH,Cooling restriction or overload,Scheduled inspection and preventive servicing,SIMULATED
+ML-0150,MTR-ABB-001,Corrective,BRG-TEMP,,,SIMULATED
